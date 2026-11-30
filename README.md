@@ -5,3 +5,4 @@ luces de vw
 anotar observaciones del Sentra 
 investigar métodos para descartar fallas 
 5 whys
+jit
