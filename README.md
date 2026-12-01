@@ -7,3 +7,4 @@ investigar métodos para descartar fallas
 5 whys
 jit
 actualizar cv
+5
