@@ -9,3 +9,4 @@ jit
 actualizar cv
 5
 gears 2 desbloqueado 
+tarea maestría 
