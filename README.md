@@ -8,3 +8,4 @@ investigar métodos para descartar fallas
 jit
 actualizar cv
 5
+gears 2 desbloqueado 
