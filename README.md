@@ -11,3 +11,5 @@ actualizar cv
 gears 2 desbloqueado 
 tarea maestría 
 luces vicho
+260,992 4000 02/12/26
+352,622 4472 03/12/26
